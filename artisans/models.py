@@ -21,6 +21,7 @@ class ServiceRequest(models.Model):
     service_type = models.CharField(max_length=100)
     description = models.TextField()
     created_at = models.DateTimeField(auto_now_add=True)
+    accepted_by = models.ForeignKey('Artisan', null=True, blank=True, on_delete=models.SET_NULL, related_name='accepted_requests')
 
     def __str__(self):
         return f"Service Request from {self.name}"
