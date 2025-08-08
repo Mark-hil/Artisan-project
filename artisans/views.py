@@ -64,3 +64,11 @@ def view_requested_services(request):
     services = ServiceRequest.objects.all()
     context = {'services': services}
     return render(request, 'artisans/view_requested_services.html', context)
+
+
+def accept_service_request(request, request_id):
+    service_request = get_object_or_404(ServiceRequest, id=request_id)
+    artisan = request.user.artisan  
+    service_request.accepted_by = artisan
+    service_request.save()
+    return redirect('view_requested_services')

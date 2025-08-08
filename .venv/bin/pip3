@@ -1,5 +1,5 @@
 #!/bin/sh
-'''exec' "/home/mark-hill/Desktop/project/artisan project/artisan_project/.venv/bin/python" "$0" "$@"
+'''exec' "/home/mark-hill/Desktop/project/Phase 1/artisan project/artisan_project/.venv/bin/python" "$0" "$@"
 ' '''
 # -*- coding: utf-8 -*-
 import re
